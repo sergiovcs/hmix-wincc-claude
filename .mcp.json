@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "hmix": {
-      "type": "http",
-      "url": "https://ai.hmix.tech/claude/mcp"
-    }
-  }
-}
