@@ -1,7 +1,7 @@
 {
   "name": "hmix-wincc",
   "displayName": "HMIx for WinCC Unified & V8",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find ready-made controls or create Dynamic SVGs and Custom Web Controls with AI for WinCC Unified, WinCC V8 and Unified Comfort Panels.",
   "author": {
     "name": "HMIx",
@@ -21,7 +21,5 @@
     "HMI",
     "SCADA",
     "WinCC OA"
-  ],
-  "icon": "./assets/hmix-badge.png",
-  "privacyPolicyUrl": "https://ai.hmix.tech/claude/privacy"
+  ]
 }
