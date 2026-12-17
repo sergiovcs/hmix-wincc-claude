@@ -2,7 +2,7 @@
 
 Describe what an operator needs to see or do on a screen. HMIx can find a ready-made control, compare its inputs with your tags, or generate a new design with AI. You can also return to a draft or retrieve an earlier version.
 
-![HMIx controls for WinCC, including a dashboard, a digital twin, a motor and a valve](assets/overview.png)
+[Explore the WinCC gallery with Dynamic SVGs and Custom Web Controls](https://github.com/sergiovcs/hmix-wincc-claude/tree/gallery#readme)
 
 ## Get started in Claude
 
@@ -18,8 +18,6 @@ Describe what an operator needs to see or do on a screen. HMIx can find a ready-
 
 You get catalog matches, available previews, properties and compatibility information. Dynamic SVGs are useful for fill levels, state colors, movement and visibility. Ask to download the one you choose.
 
-![Dynamic SVG examples for tanks, valves, motors and pumps](assets/dynamic-svg.png)
-
 ### Create a Custom Web Control with AI
 
 > Draft a guided 720 × 400 dashboard for my Unified Comfort Panel. Show motor speed in rpm and an alarm table. Emit the row ID when I tap a row. Save just the brief.
@@ -27,8 +25,6 @@ You get catalog matches, available previews, properties and compatibility inform
 This creates a workspace with a link. When you choose to generate, review the questions, design, tag and event definitions, simulation and final package. You can delegate intermediate reviews if you prefer. Publication and external synchronization are separate choices.
 
 Custom Web Controls (CWCs) can include charts, widgets, tables, digital twin views and chatbot interfaces. You supply any external data or service an interface needs. WinCC OA uses its own Web Widget format.
-
-![Custom Web Controls for dashboards, data tables, digital twins and widgets](assets/web-controls.png)
 
 ### Return to a saved project
 
